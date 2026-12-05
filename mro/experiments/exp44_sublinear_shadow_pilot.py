@@ -1,4 +1,4 @@
-"""Experiment 44 (README Follow-up 55; manuscript Discussion item 3,
+"""Experiment 44 (protocol note 55; manuscript Discussion item 3,
 "P0-1": a genuinely measurement-sublinear pilot). Compares the classical-
 shadow pilot (`measurement_simulator_shadow.py`, validated in its own
 self-test) against the direct-tomography pilot Follow-up 44/Ablation A
@@ -16,7 +16,7 @@ well below 255 up to 1M to directly probe this low-budget regime, not
 just the 10K-1M range used elsewhere in this project.
 
 Usage:
-    python run_experiment44_sublinear_shadow_pilot.py [--smoke]
+    python -m mro experiment 44 --inputs PATH --output PATH [--smoke]
 """
 import argparse
 import csv

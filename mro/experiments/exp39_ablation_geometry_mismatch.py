@@ -1,4 +1,4 @@
-"""Experiment 39 (README Follow-up 50; manuscript Discussion item 8's
+"""Experiment 39 (protocol note 50; manuscript Discussion item 8's
 own flagged gap: "a plausible symptom... not yet directly confirmed by a
 dedicated ablation"). Guide document Ablation A: decompose Follow-up
 44's adaptive recovery (~20% mean, well short of the 100%-by-definition
@@ -30,7 +30,7 @@ Jacobian computation at all, only cheap pilot simulation +
 compute_R_manifold calls.
 
 Usage:
-    python run_experiment39_ablation_geometry_mismatch.py [--smoke]
+    python -m mro experiment 39 --inputs PATH --output PATH [--smoke]
 """
 import argparse
 import csv

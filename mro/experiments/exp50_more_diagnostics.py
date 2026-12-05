@@ -1,4 +1,4 @@
-"""Experiment 50 (README Follow-up 62). Follow-up 57 (Experiment 46)
+"""Experiment 50 (protocol note 62). Follow-up 57 (Experiment 46)
 tested one alternative to von Neumann entropy (linear entropy) and left
 Discussion item 7 partially open: "only one alternative diagnostic has
 been tested." This experiment adds two more, chosen to be maximally
@@ -27,7 +27,7 @@ minor variations:
      from any gradient-estimation question.
 
 Usage:
-    python run_experiment50_more_diagnostics.py [--smoke]
+    python -m mro experiment 50 --inputs PATH --output PATH [--smoke]
 """
 import argparse
 import csv

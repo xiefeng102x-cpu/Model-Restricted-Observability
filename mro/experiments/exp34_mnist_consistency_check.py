@@ -1,4 +1,4 @@
-"""Experiment 34 (README Follow-up 45): does Follow-up 42/43/44's
+"""Experiment 34 (protocol note 45): does Follow-up 42/43/44's
 before/after-evasion-then-adaptive-fix pattern hold for MNIST too, not
 just BloodMNIST?
 
@@ -35,7 +35,7 @@ Three checks, mirroring Follow-up 42/43/44 exactly:
       the full ambient space for both before and after.
 
 Usage:
-    python run_experiment34_mnist_consistency_check.py [--smoke]
+    python -m mro experiment 34 --inputs PATH --output PATH [--smoke]
 """
 import argparse
 import csv

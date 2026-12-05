@@ -1,4 +1,4 @@
-"""Experiment 33 (README Follow-up 44): turning Follow-up 42/43's negative
+"""Experiment 33 (protocol note 44): turning Follow-up 42/43's negative
 finding ("static, clean-data-only calibration barely survives this
 project's core task-invariant perturbation") into a constructive,
 positive result -- an adaptive re-calibration scheme, VALIDATED to
@@ -39,13 +39,13 @@ parameter, added for exactly this purpose):
      j*_adaptive recover, vs. Follow-up 43's static j*_C(before) and the
      oracle_after upper bound?
 
-All from already-persisted artifacts (results/manifold_artifacts/*.npz)
+All from already-persisted artifacts (data/manifold_artifacts/*.npz)
 -- no retraining, no fresh autograd Jacobian computation; only cheap
 binomial pilot sampling + eigendecomposition + small SVDs, so many
 repeats per (seed, budget) cell are affordable.
 
 Usage:
-    python run_experiment33_adaptive_pilot_recalibration.py [--smoke]
+    python -m mro experiment 33 --inputs PATH --output PATH [--smoke]
 """
 import argparse
 import csv

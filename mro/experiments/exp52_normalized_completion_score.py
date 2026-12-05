@@ -1,4 +1,4 @@
-"""Experiment 52 (README Follow-up 65; guide/model_restricted_observability_
+"""Experiment 52 (protocol note 65; guide/model_restricted_observability_
 theory_revision_plan.md Section 4). The completion selection rule used
 throughout this project is `j* = argmax_j |r_DC_coef[j]|^2` -- the
 NUMERATOR of the true one-step blind-amplitude reduction. The guide
@@ -21,7 +21,7 @@ when they disagree, how much gamma_D_C is actually left on the table by
 the simpler (numerator-only) rule, in absolute and relative terms.
 
 Usage:
-    python run_experiment52_normalized_completion_score.py [--smoke]
+    python -m mro experiment 52 --inputs PATH --output PATH [--smoke]
 """
 import argparse
 import csv

@@ -1,4 +1,4 @@
-"""Experiment 46 (README Follow-up 57; manuscript Discussion item 7,
+"""Experiment 46 (protocol note 57; manuscript Discussion item 7,
 "Diagnostic scope": the diagnostic studied throughout is von Neumann
 entropy, "whether the same mechanism holds for other spectral ...
 diagnostics is untested" -- P1(a)). Cross-checks the core mechanism
@@ -26,7 +26,7 @@ budget): R_manifold, static recovery, and adaptive recovery, all
 recomputed under the swapped diagnostic.
 
 Usage:
-    python run_experiment46_alternative_diagnostic_linear_entropy.py [--smoke]
+    python -m mro experiment 46 --inputs PATH --output PATH [--smoke]
 """
 import argparse
 import csv

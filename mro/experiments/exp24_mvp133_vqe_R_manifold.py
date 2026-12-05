@@ -17,7 +17,7 @@ reported as a mechanistic check of the R_manifold machinery, not offered
 as a second classifier-grade case study.
 
 Usage:
-    python run_experiment24_mvp133_vqe_R_manifold.py [--smoke]
+    python -m mro experiment 24 --inputs PATH --output PATH [--smoke]
 """
 import argparse
 import csv

@@ -1,4 +1,4 @@
-"""Experiment 40 (README Follow-up 51; guide Section 15's "Ablation B —
+"""Experiment 40 (protocol note 51; guide Section 15's "Ablation B —
 candidate-pool restriction cost"). Orthogonal to Ablation A (Experiment 39,
 which held the measurement BASIS fixed at "one real Pauli string" and
 decomposed pilot-noise vs. geometry-mismatch cost): this ablation holds
@@ -40,7 +40,7 @@ Zero retraining cost: reuses Experiment 25's persisted (rho_A, jac)
 "after" artifacts unchanged.
 
 Usage:
-    python run_experiment40_ablation_candidate_pool_restriction.py [--smoke]
+    python -m mro experiment 40 --inputs PATH --output PATH [--smoke]
 """
 import argparse
 import csv

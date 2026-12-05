@@ -1,4 +1,4 @@
-"""Experiment 32 (README Follow-up 43): the new direction's second
+"""Experiment 32 (protocol note 43): the new direction's second
 headline test, directly connecting back to this project's core backdoor-
 relevant question (paper11's whole premise: a task-invariant perturbation
 -- the ZZ-null-unitary -- that leaves the classifier's output exactly
@@ -34,7 +34,7 @@ For each of the 5 BloodMNIST seeds:
                         actually recover")
 
 Usage:
-    python run_experiment32_before_after_completion_evasion.py
+    python -m mro experiment 32 --inputs PATH --output PATH
 """
 import csv
 from pathlib import Path

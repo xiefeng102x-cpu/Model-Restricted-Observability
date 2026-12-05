@@ -1,4 +1,4 @@
-"""Experiment 53 (README Follow-up 68; guide/model_restricted_observability_
+"""Experiment 53 (protocol note 68; guide/model_restricted_observability_
 theory_revision_plan.md Section 14.1: "至少增加一个 ... 比较对象: 1. naive
 per-operator allocation; 2. grouped tomography; 3. classical shadows").
 
@@ -20,7 +20,7 @@ variance-inflating shadow-inversion correction factor since every shot
 within a setting genuinely used that exact basis throughout.
 
 Usage:
-    python run_experiment53_grouped_pauli_baseline.py [--smoke]
+    python -m mro experiment 53 --inputs PATH --output PATH [--smoke]
 """
 import argparse
 import csv

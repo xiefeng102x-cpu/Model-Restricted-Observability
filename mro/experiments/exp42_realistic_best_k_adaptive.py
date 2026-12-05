@@ -1,4 +1,4 @@
-"""Experiment 42 (README Follow-up 53; "item E" -- turning Ablation B's
+"""Experiment 42 (protocol note 53; "item E" -- turning Ablation B's
 characterized ceiling into an actual validated method, the way Experiment
 37 turned the static/adaptive gap into the Gated Adaptive Audit).
 
@@ -32,7 +32,7 @@ realistic Paulis can out-perform the single-Pauli oracle used as its
 denominator -- true, but a confusing way to report this experiment.)
 
 Usage:
-    python run_experiment42_realistic_best_k_adaptive.py [--smoke]
+    python -m mro experiment 42 --inputs PATH --output PATH [--smoke]
 """
 import argparse
 import csv

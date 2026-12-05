@@ -1,4 +1,4 @@
-"""Experiment 41 (README Follow-up 52). Follow-up 50 (Ablation A) found
+"""Experiment 41 (protocol note 52). Follow-up 50 (Ablation A) found
 the geometry-mismatch-only recovery ceiling `c` varies ~20x across the 5
 BloodMNIST seeds (4.3%-77.0%) and the manuscript Discussion (item 8)
 asserts a defender "cannot know in advance ... how much this design will
@@ -33,7 +33,7 @@ relationship with any statistical power -- reported as an honest,
 small-n correlation check, not a validated predictive model.
 
 Usage:
-    python run_experiment41_ceiling_predictability_check.py
+    python -m mro experiment 41 --inputs PATH --output PATH
 """
 
 import numpy as np
